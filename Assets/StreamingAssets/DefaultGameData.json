@@ -1,0 +1,859 @@
+{
+  "gameStats": {
+    "hasGameStarted": false,
+    "playerName": "",
+    "borderRadius": 120,
+    "runInBackground": true,
+    "doAlienSpawning": true,
+    "doAlienDamage": true,
+    "doAsteroidSpawning": true,
+    "doAsteroidDamage": true,
+    "doTurretDamage": true,
+    "doPlanetSounds": true,
+    "doAlienSounds": true,
+    "doWeaponSounds": true,
+    "doBuildingSounds": true,
+    "doAsteroidSounds": true
+  },
+
+  "buildingStats": {
+    "universalBuildingConstants": {
+      "cityPopulationCountConstant": 200, // All cities have this population count
+      "maxBuildingHealthConstant": 50, // All buildings have this health
+      "buildingHealthRegenRateConstant": 2, // The rate at which buildings regen their health
+      "displayBuildMenuFromDistanceInRadiiConstant": 2.5 // How far away the build menu is displayed from
+    },
+    "buildingPrices": { // Prices of each building
+      "city": {
+        "population": 0,
+        "oil": 100,
+        "iron": 20,
+        "titanium": 0,
+        "crystals": 0,
+        "uranium": 0
+      },
+      "oilRig": {
+        "population": 2,
+        "oil": 0,
+        "iron": 150,
+        "titanium": 80,
+        "crystals": 0,
+        "uranium": 0
+      },
+      "metalMine": {
+        "population": 4,
+        "oil": 100,
+        "iron": 0,
+        "titanium": 0,
+        "crystals": 0,
+        "uranium": 0
+      },
+      "crystalsMine": {
+        "population": 20,
+        "oil": 5000,
+        "iron": 500,
+        "titanium": 600,
+        "crystals": 0,
+        "uranium": 750
+      },
+      "uraniumMine": {
+        "population": 10,
+        "oil": 1000,
+        "iron": 900,
+        "titanium": 700,
+        "crystals": 0,
+        "uranium": 0
+      },
+      "machineGun": {
+        "population": 10,
+        "oil": 2000,
+        "iron": 250,
+        "titanium": 200,
+        "crystals": 0,
+        "uranium": 300
+      },
+      "superMachineGun": {
+        "population": 15,
+        "oil": 4000,
+        "iron": 2000,
+        "titanium": 500,
+        "crystals": 0,
+        "uranium": 1000
+      },
+      "sniperTurret": {
+        "population": 50,
+        "oil": 3000,
+        "iron": 5000,
+        "titanium": 3000,
+        "crystals": 0,
+        "uranium": 2000
+      },
+      "missileLauncher": {
+        "population": 50,
+        "oil": 8000,
+        "iron": 4000,
+        "titanium": 2000,
+        "crystals": 0,
+        "uranium": 3000
+      }
+    },
+    "turretStats": { // Stats for each turret
+      "turretDamageMultiplier": 1, // The damage multiplier for all turrets
+      "turretReloadRateMultiplier": 1, // The reload rate multiplier for all turrets
+      "machineGun": {
+        "range": 30,
+        "speed": 50,
+        "reloadRate": 0.2,
+        "damagePerHit": 3
+      },
+      "superMachineGun": {
+        "range": 40,
+        "speed": 100,
+        "reloadRate": 0.1,
+        "damagePerHit": 1
+      },
+      "missileLauncher": {
+        "range": 30,
+        "speed": 0,
+        "reloadRate": 1,
+        "damagePerHit": 20
+      },
+      "sniperTurret": {
+        "range": 50,
+        "speed": 200,
+        "reloadRate": 1,
+        "damagePerHit": 15
+      }
+
+    },
+    "buildingData": [
+    ]
+  },
+
+  "planetStats": {
+    "gravitationalAccelerationConstant": 200,
+    "planet1Stats": {
+      "planetNamePositionSize": {
+        "gameName": "Top Galactica",
+        "xPositionOfCentre": 0,
+        "yPositionOfCentre": 0,
+        "radius": 28.42,
+        "displayRadius": 1000,
+        "gravitationalRadius": 0,
+        "cloudVelocity": 2
+      },
+      "planetPopulationStats": {
+        "populationCount": 0,
+        "populationDemand": 0
+      },
+      "planetBuildingCounts": {
+        "cityCount": 0,
+        "oilRigCount": 0,
+        "metalMineCount": 0,
+        "crystalMineCount": 0,
+        "uraniumMineCount": 0
+      },
+      "planetResourceRates": {
+        "netOilPerSecond": 0,
+        "oilPerSecond": 0,
+        "ironPerSecond": 0,
+        "titaniumPerSecond": 0,
+        "crystalsPerSecond": 0,
+        "uraniumPerSecond": 0
+      }
+    },
+    "planet2Stats": {
+      "planetNamePositionSize": {
+        "gameName": "Solaris Sigma",
+        "xPositionOfCentre": 0,
+        "yPositionOfCentre": 0,
+        "radius": 25.62,
+        "displayRadius": 900,
+        "gravitationalRadius": 0,
+        "cloudVelocity": 3.2
+      },
+      "planetPopulationStats": {
+        "populationCount": 0,
+        "populationDemand": 0
+      },
+      "planetBuildingCounts": {
+        "cityCount": 0,
+        "oilRigCount": 0,
+        "metalMineCount": 0,
+        "crystalMineCount": 0,
+        "uraniumMineCount": 0
+      },
+      "planetResourceRates": {
+        "netOilPerSecond": 0,
+        "oilPerSecond": 0,
+        "ironPerSecond": 0,
+        "titaniumPerSecond": 0,
+        "crystalsPerSecond": 0,
+        "uraniumPerSecond": 0
+      }
+    },
+    "planet3Stats": {
+      "planetNamePositionSize": {
+        "gameName": "Aetherius Alpha",
+        "xPositionOfCentre": 0,
+        "yPositionOfCentre": 0,
+        "radius": 22.75,
+        "displayRadius": 800,
+        "gravitationalRadius": 0,
+        "cloudVelocity": 2.2
+      },
+      "planetPopulationStats": {
+        "populationCount": 0,
+        "populationDemand": 0
+      },
+      "planetBuildingCounts": {
+        "cityCount": 0,
+        "oilRigCount": 0,
+        "metalMineCount": 0,
+        "crystalMineCount": 0,
+        "uraniumMineCount": 0
+      },
+      "planetResourceRates": {
+        "netOilPerSecond": 0,
+        "oilPerSecond": 0,
+        "ironPerSecond": 0,
+        "titaniumPerSecond": 0,
+        "crystalsPerSecond": 0,
+        "uraniumPerSecond": 0
+      }
+    },
+    "planet4Stats": {
+      "planetNamePositionSize": {
+        "gameName": "Selvaris Dosphere",
+        "xPositionOfCentre": 0,
+        "yPositionOfCentre": 0,
+        "radius": 19.88,
+        "displayRadius": 700,
+        "gravitationalRadius": 0,
+        "cloudVelocity": 2.4
+      },
+      "planetPopulationStats": {
+        "populationCount": 0,
+        "populationDemand": 0
+      },
+      "planetBuildingCounts": {
+        "cityCount": 0,
+        "oilRigCount": 0,
+        "metalMineCount": 0,
+        "crystalMineCount": 0,
+        "uraniumMineCount": 0
+      },
+      "planetResourceRates": {
+        "netOilPerSecond": 0,
+        "oilPerSecond": 0,
+        "ironPerSecond": 0,
+        "titaniumPerSecond": 0,
+        "crystalsPerSecond": 0,
+        "uraniumPerSecond": 0
+      }
+    },
+    "planet5Stats": {
+      "planetNamePositionSize": {
+        "gameName": "omega Prime",
+        "xPositionOfCentre": 0,
+        "yPositionOfCentre": 0,
+        "radius": 19.32,
+        "displayRadius": 680,
+        "gravitationalRadius": 0,
+        "cloudVelocity": 1.4
+      },
+      "planetPopulationStats": {
+        "populationCount": 0,
+        "populationDemand": 0
+      },
+      "planetBuildingCounts": { // Probably irrelevant so remove it
+        "cityCount": 0,
+        "oilRigCount": 0,
+        "metalMineCount": 0,
+        "crystalMineCount": 0,
+        "uraniumMineCount": 0
+      },
+      "planetResourceRates": {
+        "netOilPerSecond": 0,
+        "oilPerSecond": 0,
+        "ironPerSecond": 0,
+        "titaniumPerSecond": 0,
+        "crystalsPerSecond": 0,
+        "uraniumPerSecond": 0
+      }
+    },
+    "planet6Stats": {
+      "planetNamePositionSize": {
+        "gameName": "vortexia",
+        "xPositionOfCentre": 0,
+        "yPositionOfCentre": 0,
+        "radius": 17.08,
+        "displayRadius": 600,
+        "gravitationalRadius": 0,
+        "cloudVelocity": 3.4
+      },
+      "planetPopulationStats": {
+        "populationCount": 0,
+        "populationDemand": 0
+      },
+      "planetBuildingCounts": {
+        "cityCount": 0,
+        "oilRigCount": 0,
+        "metalMineCount": 0,
+        "crystalMineCount": 0,
+        "uraniumMineCount": 0
+      },
+      "planetResourceRates": {
+        "netOilPerSecond": 0,
+        "oilPerSecond": 0,
+        "ironPerSecond": 0,
+        "titaniumPerSecond": 0,
+        "crystalsPerSecond": 0,
+        "uraniumPerSecond": 0
+      }
+    },
+    "planet7Stats": {
+      "planetNamePositionSize": {
+        "gameName": "Dark Eterna",
+        "xPositionOfCentre": 0,
+        "yPositionOfCentre": 0,
+        "radius": 14.224,
+        "displayRadius": 500,
+        "gravitationalRadius": 0,
+        "cloudVelocity": 8
+      },
+      "planetPopulationStats": {
+        "populationCount": 0,
+        "populationDemand": 0
+      },
+      "planetBuildingCounts": {
+        "cityCount": 0,
+        "oilRigCount": 0,
+        "metalMineCount": 0,
+        "crystalMineCount": 0,
+        "uraniumMineCount": 0
+      },
+      "planetResourceRates": {
+        "netOilPerSecond": 0,
+        "oilPerSecond": 0,
+        "ironPerSecond": 0,
+        "titaniumPerSecond": 0,
+        "crystalsPerSecond": 0,
+        "uraniumPerSecond": 0
+      }
+    },
+    "planet8Stats": {
+      "planetNamePositionSize": {
+        "gameName": "Botomic Gamma",
+        "xPositionOfCentre": 0,
+        "yPositionOfCentre": 0,
+        "radius": 11.382,
+        "displayRadius": 400,
+        "gravitationalRadius": 0,
+        "cloudVelocity": 100
+      },
+      "planetPopulationStats": {
+        "populationCount": 0,
+        "populationDemand": 0
+      },
+      "planetBuildingCounts": {
+        "cityCount": 0,
+        "oilRigCount": 0,
+        "metalMineCount": 0,
+        "crystalMineCount": 0,
+        "uraniumMineCount": 0
+      },
+      "planetResourceRates": {
+        "netOilPerSecond": 0,
+        "oilPerSecond": 0,
+        "ironPerSecond": 0,
+        "titaniumPerSecond": 0,
+        "crystalsPerSecond": 0,
+        "uraniumPerSecond": 0
+      }
+    }
+  },
+
+  "playerInfo": {
+    "playerConstants": {
+      "accelerationRate": 1.5,
+      "decelerationRate": 1,
+      "decelerationThreshold": 300,
+      "decelerationDamage": 0.015,
+      "shiftSpeedMultiplier": 2
+    },
+    "playerStats": {
+      "playerPosition": {
+        "xPosition": -6.184849,
+        "yPosition": -3.617311,
+        "zPosition": -6.568224,
+        "rotation": 0,
+        "currentPlanet": "",
+        "currentPlanetNumber": 0,
+        "onGround": false,
+        "onPlanet": false,
+        "onBorder": false,
+        "velocity": 0,
+        "previousFrameVelocity": 0,
+        "maxVelocity": 16,
+        "currentTime": 0,
+        "previousTime": 0
+      },
+      "playerHealth": {
+        "health": 20,
+        "maxHealth": 20,
+        "healthRegenRate": 1
+      },
+      "playerWeapons": {
+        "bulletRange": 30,
+        "bulletReloadRate": 0.5,
+        "bulletDamage": 2,
+        "bulletVelocity": 31,
+
+        "missileRange": 50,
+        "missileReloadRate": 3,
+        "missileDamage": 40,
+        "missileInitialVelocity": 1,
+        "missileInitialAcceleration": 10,
+        "missileJerk": 200
+      }
+    }
+  },
+
+  "xpLevelStats": {
+    "currentLevel": 1,
+    "xpLevel1": {
+      "netOil": 0,
+      "alienSpawnRate": 10,
+      "maxAliens": 2,
+      "alienHP": 20,
+      "alienDamage": 1,
+      "asteroidSpawnVelocity": 10,
+      "asteroidHP": 20
+    },
+    "xpLevel2": {
+      "netOil": 5000,
+      "alienSpawnRate": 9,
+      "maxAliens": 3,
+      "alienHP": 25,
+      "alienDamage": 1.2,
+      "asteroidSpawnVelocity": 11,
+      "asteroidHP": 24
+    },
+    "xpLevel3": {
+      "netOil": 12000,
+      "alienSpawnRate": 8,
+      "maxAliens": 4,
+      "alienHP": 30,
+      "alienDamage": 1.5,
+      "asteroidSpawnVelocity": 12,
+      "asteroidHP": 28
+    },
+    "xpLevel4": {
+      "netOil": 20000,
+      "alienSpawnRate": 7,
+      "maxAliens": 5,
+      "alienHP": 35,
+      "alienDamage": 2,
+      "asteroidSpawnVelocity": 13,
+      "asteroidHP": 32
+    },
+    "xpLevel5": {
+      "netOil": 30000,
+      "alienSpawnRate": 6,
+      "maxAliens": 6,
+      "alienHP": 40,
+      "alienDamage": 2.5,
+      "asteroidSpawnVelocity": 14,
+      "asteroidHP": 36
+    },
+    "xpLevel6": {
+      "netOil": 40000,
+      "alienSpawnRate": 5,
+      "maxAliens": 7,
+      "alienHP": 50,
+      "alienDamage": 4,
+      "asteroidSpawnVelocity": 17,
+      "asteroidHP": 40
+    },
+    "xpLevel7": {
+      "netOil": 65000,
+      "alienSpawnRate": 4,
+      "maxAliens": 8,
+      "alienHP": 65,
+      "alienDamage": 8,
+      "asteroidSpawnVelocity": 23,
+      "asteroidHP": 44
+    },
+    "xpLevel8": {
+      "netOil": 90000,
+      "alienSpawnRate": 2,
+      "maxAliens": 9,
+      "alienHP": 90,
+      "alienDamage": 12,
+      "asteroidSpawnVelocity": 30,
+      "asteroidHP": 48
+    },
+    "xpLevel9": {
+      "netOil": 120000,
+      "alienSpawnRate": 1,
+      "maxAliens": 10,
+      "alienHP": 120,
+      "alienDamage": 15,
+      "asteroidSpawnVelocity": 40,
+      "asteroidHP": 52
+    },
+    "xpLevel10": {
+      "netOil": 150000,
+      "alienSpawnRate": 0.25,
+      "maxAliens": 12,
+      "alienHP": 150,
+      "alienDamage": 25,
+      "asteroidSpawnVelocity": 50,
+      "asteroidHP": 56
+    }
+  },
+
+  "alienStats": {
+    "pathFindingSettings": {
+      "displayNodeGizmos": false,
+      "nodeDensity": 0.1,
+      "xSize": 250,
+      "ySize": 250,
+      "nodeEnabledCheckInterval": 0.1,
+      "pathFindingUpdateInterval": 1
+    },
+    "count": 0,
+    "maxCount": 2,
+    "spawnRate": 10, // (per sec) Ensures they don't all spawn at once when the player loads in
+    "maxHealth": 20,
+    "bulletDamage": 1,
+    "bulletSpeed": 30,
+    "bulletReloadRate": 0.5,
+    "bulletRange": 23,
+    "minSpawnRadius": 40,
+    "maxSpawnRadius": 50,
+    "hostileRadius": 80,
+    "attackingRange": 15,
+    "velocity": 15,
+    "acceleration": 1
+  },
+
+  "asteroidStats": {
+    "minSpawnRadius": 50,
+    "maxSpawnRadius": 100,
+    "count": 0,
+    "maxCount": 25,
+    "spawnRate": 2, // (per sec) Ensures they don't all spawn at once when the player loads in
+    "minSpawnVelocity": 1,
+    "maxSpawnVelocity": 10,
+    "minSpawnAngularVelocity": 0.1,
+    "maxSpawnAngularVelocity": 1,
+    "maxHealth": 20,
+    "buildingDamage": 1
+  },
+
+  "upgradesStats": {
+    "health": {
+      "level": 1,
+      "values": {
+        "level1": 20,
+        "level2": 22,
+        "level3": 25,
+        "level4": 28,
+        "level5": 30,
+        "level6": 35,
+        "level7": 40,
+        "level8": 45,
+        "level9": 50,
+        "level10": 60
+      },
+      "upgCosts": {
+        "level1": 45,
+        "level2": 50,
+        "level3": 60,
+        "level4": 75,
+        "level5": 90,
+        "level6": 110,
+        "level7": 130,
+        "level8": 150,
+        "level9": 180,
+        "level10": 200
+      }
+    },
+    "healthRegenRate": {
+      "level": 1,
+      "values": {
+        "level1": 1,
+        "level2": 1.2,
+        "level3": 1.4,
+        "level4": 1.6,
+        "level5": 1.8,
+        "level6": 2,
+        "level7": 2.2,
+        "level8": 2.4,
+        "level9": 2.6,
+        "level10": 2.8
+      },
+      "upgCosts": {
+        "level1": 45,
+        "level2": 50,
+        "level3": 60,
+        "level4": 75,
+        "level5": 90,
+        "level6": 110,
+        "level7": 130,
+        "level8": 150,
+        "level9": 180,
+        "level10": 200
+      }
+    },
+    "bulletReloadRate": {
+      "level": 1,
+      "values": {
+        "level1": 0.4,
+        "level2": 0.38,
+        "level3": 0.35,
+        "level4": 0.32,
+        "level5": 0.3,
+        "level6": 0.28,
+        "level7": 0.25,
+        "level8": 0.22,
+        "level9": 0.2,
+        "level10": 0.18
+      },
+      "upgCosts": {
+        "level1": 45,
+        "level2": 50,
+        "level3": 60,
+        "level4": 75,
+        "level5": 90,
+        "level6": 110,
+        "level7": 130,
+        "level8": 150,
+        "level9": 180,
+        "level10": 200
+      }
+    },
+    "bulletDamage": {
+      "level": 1,
+      "values": {
+        "level1": 2,
+        "level2": 2.5,
+        "level3": 3,
+        "level4": 3.5,
+        "level5": 4,
+        "level6": 4.5,
+        "level7": 5,
+        "level8": 5.5,
+        "level9": 6,
+        "level10": 6.5
+      },
+      "upgCosts": {
+        "level1": 45,
+        "level2": 50,
+        "level3": 60,
+        "level4": 75,
+        "level5": 90,
+        "level6": 110,
+        "level7": 130,
+        "level8": 150,
+        "level9": 180,
+        "level10": 200
+      }
+    },
+    "bulletRange": {
+      "level": 1,
+      "values": {
+        "level1": 30,
+        "level2": 33,
+        "level3": 36,
+        "level4": 40,
+        "level5": 43,
+        "level6": 46,
+        "level7": 50,
+        "level8": 53,
+        "level9": 56,
+        "level10": 60
+      },
+      "upgCosts": {
+        "level1": 45,
+        "level2": 50,
+        "level3": 60,
+        "level4": 75,
+        "level5": 90,
+        "level6": 110,
+        "level7": 130,
+        "level8": 150,
+        "level9": 180,
+        "level10": 200
+      }
+    },
+    "missileDamage": {
+      "level": 1,
+      "values": {
+        "level1": 40,
+        "level2": 45,
+        "level3": 50,
+        "level4": 55,
+        "level5": 60,
+        "level6": 65,
+        "level7": 70,
+        "level8": 75,
+        "level9": 80,
+        "level10": 85
+      },
+      "upgCosts": {
+        "level1": 45,
+        "level2": 50,
+        "level3": 60,
+        "level4": 75,
+        "level5": 90,
+        "level6": 110,
+        "level7": 130,
+        "level8": 150,
+        "level9": 180,
+        "level10": 200
+      }
+    },
+    "maxVelocity": {
+      "level": 1,
+      "values": {
+        "level1": 16,
+        "level2": 18,
+        "level3": 20,
+        "level4": 22,
+        "level5": 24,
+        "level6": 26,
+        "level7": 28,
+        "level8": 30,
+        "level9": 32,
+        "level10": 34
+      },
+      "upgCosts": {
+        "level1": 45,
+        "level2": 50,
+        "level3": 60,
+        "level4": 75,
+        "level5": 90,
+        "level6": 110,
+        "level7": 130,
+        "level8": 150,
+        "level9": 180,
+        "level10": 200
+      }
+    },
+    "resourceMultiplier": {
+      "level": 1,
+      "values": {
+        "level1": 1,
+        "level2": 1.1,
+        "level3": 1.2,
+        "level4": 1.3,
+        "level5": 1.4,
+        "level6": 1.5,
+        "level7": 1.6,
+        "level8": 1.7,
+        "level9": 1.8,
+        "level10": 1.9
+      },
+      "upgCosts": {
+        "level1": 45,
+        "level2": 50,
+        "level3": 60,
+        "level4": 75,
+        "level5": 90,
+        "level6": 110,
+        "level7": 130,
+        "level8": 150,
+        "level9": 180,
+        "level10": 200
+      }
+    },
+    "turretReloadRateMultiplier": {
+      "level": 1,
+      "values": {
+        "level1": 1,
+        "level2": 1.2,
+        "level3": 1.4,
+        "level4": 1.6,
+        "level5": 1.8,
+        "level6": 2.0,
+        "level7": 2.2,
+        "level8": 2.4,
+        "level9": 2.6,
+        "level10": 2.8
+      },
+      "upgCosts": {
+        "level1": 45,
+        "level2": 50,
+        "level3": 60,
+        "level4": 75,
+        "level5": 90,
+        "level6": 110,
+        "level7": 130,
+        "level8": 150,
+        "level9": 180,
+        "level10": 200
+      }
+    },
+    "turretDamageMultiplier": {
+      "level": 1,
+      "values": {
+        "level1": 1,
+        "level2": 1.1,
+        "level3": 1.2,
+        "level4": 1.3,
+        "level5": 1.4,
+        "level6": 1.5,
+        "level7": 1.6,
+        "level8": 1.7,
+        "level9": 1.8,
+        "level10": 1.9
+      },
+      "upgCosts": {
+        "level1": 45,
+        "level2": 50,
+        "level3": 60,
+        "level4": 75,
+        "level5": 90,
+        "level6": 110,
+        "level7": 130,
+        "level8": 150,
+        "level9": 180,
+        "level10": 200
+      }
+    }
+  },
+
+  "totalResourceStats": {
+    "totalCounts": {
+      "netOilCount": 1000,
+      "oilCount": 1000,
+      "ironCount": 100,
+      "titaniumCount": 50,
+      "crystalsCount": 0,
+      "uraniumCount": 0,
+      "universalPopulationCount": 0,
+      "universalPopulationDemand": 0
+    },
+    "totalRates": { // How quickly the player produces the resources
+      "netOilPerSecond": 0,
+      "oilPerSecond": 0,
+      "ironPerSecond": 0,
+      "titaniumPerSecond": 0,
+      "crystalsPerSecond": 0,
+      "uraniumPerSecond": 0,
+      "resourceMultiplier": 1
+    },
+    "buildingGenRateConstants": { // How quickly each building produces each resource
+      "netOilRate": 5,
+      "oilRate": 5,
+      "ironRate": 1.5,
+      "titaniumRate": 0.5,
+      "crystalsRate": 0.1,
+      "uraniumRate": 1
+    }
+  }
+
+}

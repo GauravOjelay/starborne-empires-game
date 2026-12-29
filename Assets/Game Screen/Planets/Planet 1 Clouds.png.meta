@@ -1,0 +1,455 @@
+fileFormatVersion: 2
+guid: 6003269c549f5ce4d8ac2fccc302cb23
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7643934723075687465
+    second: Planet 1 Clouds_0
+  - first:
+      213: 2927044625133487364
+    second: Planet 1 Clouds_1
+  - first:
+      213: 4517590415300293405
+    second: Planet 1 Clouds_2
+  - first:
+      213: 6786663906729309963
+    second: Planet 1 Clouds_3
+  - first:
+      213: 5963858584900467158
+    second: Planet 1 Clouds_4
+  - first:
+      213: -849809339036641936
+    second: Planet 1 Clouds_5
+  - first:
+      213: -1048698463377898663
+    second: Planet 1 Clouds_6
+  - first:
+      213: 6468527838486228314
+    second: Planet 1 Clouds_7
+  - first:
+      213: 6266263461974676980
+    second: Planet 1 Clouds_8
+  - first:
+      213: -5228275612410730182
+    second: Planet 1 Clouds_9
+  - first:
+      213: 3725845329631683271
+    second: Planet 1 Clouds_10
+  - first:
+      213: -2174398044069900702
+    second: Planet 1 Clouds_11
+  - first:
+      213: -6585375396990119939
+    second: Planet 1 Clouds_12
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Planet 1 Clouds_0
+      rect:
+        serializedVersion: 2
+        x: 2021
+        y: 5127
+        width: 160
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 924433f9126b41a60800000000000000
+      internalID: 7643934723075687465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planet 1 Clouds_1
+      rect:
+        serializedVersion: 2
+        x: 3387
+        y: 5026
+        width: 156
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4054cc21493fe9820800000000000000
+      internalID: 2927044625133487364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planet 1 Clouds_2
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 4591
+        width: 144
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d13fea82c84b1be30800000000000000
+      internalID: 4517590415300293405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planet 1 Clouds_3
+      rect:
+        serializedVersion: 2
+        x: 4230
+        y: 4473
+        width: 142
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b07b09aadd21f2e50800000000000000
+      internalID: 6786663906729309963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planet 1 Clouds_4
+      rect:
+        serializedVersion: 2
+        x: 4921
+        y: 3705
+        width: 115
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d9f7abf8c1e3c250800000000000000
+      internalID: 5963858584900467158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planet 1 Clouds_5
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 3484
+        width: 116
+        height: 155
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07559eb98eed434f0800000000000000
+      internalID: -849809339036641936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planet 1 Clouds_6
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 2696
+        width: 104
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 953ccd5cd464271f0800000000000000
+      internalID: -1048698463377898663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planet 1 Clouds_7
+      rect:
+        serializedVersion: 2
+        x: 5166
+        y: 2602
+        width: 104
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5d62b02cc3d4c950800000000000000
+      internalID: 6468527838486228314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planet 1 Clouds_8
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 1462
+        width: 116
+        height: 155
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f592082b6d36f650800000000000000
+      internalID: 6266263461974676980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planet 1 Clouds_9
+      rect:
+        serializedVersion: 2
+        x: 4650
+        y: 1073
+        width: 126
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a39ab66f70f6177b0800000000000000
+      internalID: -5228275612410730182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planet 1 Clouds_10
+      rect:
+        serializedVersion: 2
+        x: 3991
+        y: 437
+        width: 146
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c2aeb0469cd4b330800000000000000
+      internalID: 3725845329631683271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planet 1 Clouds_11
+      rect:
+        serializedVersion: 2
+        x: 1504
+        y: 152
+        width: 148
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26ec8e6df7cf2d1e0800000000000000
+      internalID: -2174398044069900702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planet 1 Clouds_12
+      rect:
+        serializedVersion: 2
+        x: 2954
+        y: 16
+        width: 162
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dff8ecd97fb0c94a0800000000000000
+      internalID: -6585375396990119939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Planet 1 Clouds_0: 7643934723075687465
+      Planet 1 Clouds_1: 2927044625133487364
+      Planet 1 Clouds_10: 3725845329631683271
+      Planet 1 Clouds_11: -2174398044069900702
+      Planet 1 Clouds_12: -6585375396990119939
+      Planet 1 Clouds_2: 4517590415300293405
+      Planet 1 Clouds_3: 6786663906729309963
+      Planet 1 Clouds_4: 5963858584900467158
+      Planet 1 Clouds_5: -849809339036641936
+      Planet 1 Clouds_6: -1048698463377898663
+      Planet 1 Clouds_7: 6468527838486228314
+      Planet 1 Clouds_8: 6266263461974676980
+      Planet 1 Clouds_9: -5228275612410730182
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
